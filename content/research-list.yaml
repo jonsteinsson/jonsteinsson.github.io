@@ -3,6 +3,13 @@ sections:
 - id: working-papers
   title: Working Papers
   works:
+  - id: 51
+    title: 'Humble VARs'
+    pdflink: "/papers/HumbleVARs.pdf"
+    coauthors: >-
+      with [Regis Barnichon](https://sites.google.com/site/regisbarnichon/), [Geert Mesters](https://www.geertmesters.com/) and [Emi Nakamura](http://eml.berkeley.edu/~enakamura)
+    abstract: >-
+      Macroeconomic VARs are often interpreted as models of the entire economy and are routinely used for structural shock identification and impulse response estimation. Yet in practice VARs are only finite-dimensional <em>approximations</em> to the underlying economy, which can lead to highly distorted identified shocks and impulse response estimates. We propose that, for structural impulse-response estimation, VARs should be used more modestly: as "power tools" in combination with externally identified shocks. Rather than specifying VARs based on unconditional fit, such as AIC or  BIC, we propose conditioning on externally identified shocks to estimate VAR impulse-response bias and select the "best" specification. Our proposed <em>Conditional Cross Validation</em> (CCV) selection criterion can target bias or mean squared error and the preferred VAR may differ across variables and horizons.
   - id: 50
     title: 'The Commoditization of Labor'
     pdflink: "/papers/Commoditization.pdf"
