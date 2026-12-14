@@ -38,7 +38,8 @@
 {{ end }}
 {{ end }}
 {{ with $work.abstract }}
-<p class="work-abstract"><a class="abstract-toggle" href="javascript:toggle({{ $work.id }})"><span class="abstract-icon" aria-hidden="true">A</span>Abstract<span id="pubabslink_{{ $work.id }}"> (click to expand)</span></a><span class="work-abstract-text" id="pubabs_{{ $work.id }}" style="display:none;">: {{ . }}</span></p>
+{{ $abstract := . | markdownify | replaceRE "^<p>|</p>\\n?$" "" }}
+<p class="work-abstract"><a class="abstract-toggle" href="javascript:toggle({{ $work.id }})"><span class="abstract-icon" aria-hidden="true">A</span>Abstract<span id="pubabslink_{{ $work.id }}"> (click to expand)</span></a><span class="work-abstract-text" id="pubabs_{{ $work.id }}" style="display:none;">: {{ $abstract | safeHTML }}</span></p>
 {{ end }}
 {{ with $work.resources }}
 {{ range $resource := . }}
