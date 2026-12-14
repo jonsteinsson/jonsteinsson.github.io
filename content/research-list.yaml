@@ -7,14 +7,14 @@ sections:
     title: 'Surrogacy in Time Series'
     pdflink: "/papers/Surrogacy.pdf"
     coauthors: >-
-      with [Regis Barnichon](https://sites.google.com/site/regisbarnichon/), [Geert Mesters](https://www.geertmesters.com/) and [Emi Nakamura](http://eml.berkeley.edu/~enakamura)
+      with [Régis Barnichon](https://sites.google.com/site/regisbarnichon/), [Geert Mesters](https://www.geertmesters.com/) and [Emi Nakamura](http://eml.berkeley.edu/~enakamura)
     abstract: >-
       This paper proposes a new approach to impulse response estimation that nests both local projections (LPs) and vector autoregressions (VARs) as special cases. The method builds on the idea of *surrogacy*, a concept originating in the medical statistics literature. In the broad class of dynamic systems admitting a linear state-space representation, we show that shorter-run outcomes can approximately recover the effects of a shock on the underlying state and thereby act as surrogates to estimate longer-run causal effects through a predictive regression. By estimating this predictive relationship directly for each horizon of interest, surrogacy-based impulse response estimators can avoid the accumulation of approximation bias associated with recursive VARs. By exploiting the full unconditional variation in shorter-run outcomes, surrogacy can also improve precision relative to local projections. Simulations confirm substantial variance reductions with limited bias.
   - id: 51
     title: 'Humble VARs'
     pdflink: "/papers/HumbleVARs.pdf"
     coauthors: >-
-      with [Regis Barnichon](https://sites.google.com/site/regisbarnichon/), [Geert Mesters](https://www.geertmesters.com/) and [Emi Nakamura](http://eml.berkeley.edu/~enakamura)
+      with [Régis Barnichon](https://sites.google.com/site/regisbarnichon/), [Geert Mesters](https://www.geertmesters.com/) and [Emi Nakamura](http://eml.berkeley.edu/~enakamura)
     abstract: >-
       Macroeconomic VARs are often interpreted as models of the entire economy and are routinely used for structural shock identification and impulse response estimation. Yet in practice VARs are only finite-dimensional *approximations* to the underlying economy, which can lead to highly distorted identified shocks and impulse response estimates. We propose that, for structural impulse-response estimation, VARs should be used more modestly: as "power tools" in combination with externally identified shocks. Rather than specifying VARs based on unconditional fit, such as AIC or  BIC, we propose conditioning on externally identified shocks to estimate VAR impulse-response bias and select the "best" specification. Our proposed *Conditional Cross Validation* (CCV) selection criterion can target bias or mean squared error and the preferred VAR may differ across variables and horizons.
   - id: 50
